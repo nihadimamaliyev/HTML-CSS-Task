@@ -1,0 +1,52 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.wan {
+    width: 100wh;
+    height: 100vh;
+
+}
+
+.wanw {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+  
+    display: block;
+
+}
+.ortaq{
+    display: inline-block ;
+}
+.ortaq:hover{
+    background-color: blueviolet;
+display: block;
+
+}
+
+.truee {
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    
+ 
+}
+
+.sri {
+    width: 200px;
+    height: 200px;
+    background-color: gold;
+    
+    
+}
+
+.frue {
+    width: 200px;
+    height: 200px;
+    background-color:rgb(90, 128, 0);
+    
+  
+}
